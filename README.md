@@ -2,6 +2,19 @@
 
 A custom kitchen extraction hood designed in SolidWorks. It uses a 3D-printed radial fan and volute, driven by a 48 V DC motor with speed control and RPM readout.
 
+<table>
+  <tr>
+    <td width="33%"><img src="images/cad-volute.jpg" alt="Volute and fan housing in SolidWorks"></td>
+    <td width="33%"><img src="images/assembly.jpg" alt="Fan unit and electronics during assembly"></td>
+    <td width="33%"><img src="images/installed.jpg" alt="Fan unit installed in the kitchen"></td>
+  </tr>
+  <tr>
+    <td>Volute and fan housing in SolidWorks.</td>
+    <td>Printed parts and electronics during assembly.</td>
+    <td>Fan unit installed, with the RPM display.</td>
+  </tr>
+</table>
+
 ## What's inside
 
 | Folder / file | Content |
