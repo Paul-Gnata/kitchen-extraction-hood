@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# SolidWorks lock/temp files
+~$*
+
+# Old iterations and print queue, kept locally only
+/\[SUPERSEEDED\]/
+/2bSliced/
+
+# Heavy CFD meshes (re-exportable from the SLDPRT files)
+/CFDs/*.STL
+/CFDs/*.stl
