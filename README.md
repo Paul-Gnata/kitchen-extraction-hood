@@ -8,24 +8,24 @@ A custom kitchen extraction hood designed in SolidWorks. It uses a 3D-printed ra
 
 <table>
   <tr>
-    <td width="33%"><img src="images/log/2025-08-installed.jpg" alt="Fan unit installed, August 2025"></td>
-    <td width="33%"><img src="images/log/2025-12-printing.jpg" alt="Printing a housing part, December 2025"></td>
-    <td width="33%"><img src="images/log/2026-06-cad-front.jpg" alt="CAD, front view, June 2026"></td>
+    <td width="33%"><img src="images/log/2025-05-impeller-print.jpg" alt="First printed impeller, May 2025"></td>
+    <td width="33%"><img src="images/log/2025-08-installed.jpg" alt="v1 installed, August 2025"></td>
+    <td width="33%"><img src="images/log/2026-06-cad-front.jpg" alt="v2 CAD, front view, June 2026"></td>
   </tr>
   <tr>
-    <td><b>Aug 2025</b>: unit installed in the kitchen, with the RPM display on the side. <!-- TODO: version --></td>
-    <td><b>Dec 2025</b>: printing parts for the next iteration. <!-- TODO: which part --></td>
-    <td><b>Jun 2026</b>: volute and housing in SolidWorks, front view.</td>
+    <td><b>May 2025</b>: the first printed impeller.</td>
+    <td><b>Aug 2025</b>: v1 installed in the kitchen, with the voltage meter on the side.</td>
+    <td><b>Jun 2026</b>: v2 in SolidWorks. Same volute, reprinted impeller, and the rear gearbox replaced by a DC motor.</td>
   </tr>
   <tr>
-    <td><img src="images/log/2026-06-cad-back.jpg" alt="CAD, back view with motor and power supply"></td>
-    <td><img src="images/log/2026-09-bench.jpg" alt="Bench assembly, September 2026"></td>
-    <td><img src="images/log/2026-09-installed.jpg" alt="Fan unit installed, September 2026"></td>
+    <td><img src="images/log/2026-06-cad-back.jpg" alt="v2 CAD, back view with DC motor"></td>
+    <td><img src="images/log/2026-09-bench.jpg" alt="v2 assembly, September 2026"></td>
+    <td><img src="images/log/2026-09-installed.jpg" alt="v2 installed, front view, September 2026"></td>
   </tr>
   <tr>
-    <td><b>Jun 2026</b>: back view, with the DC motor and the power supply mounted on the housing.</td>
-    <td><b>Sep 2026</b>: bench assembly of printed parts, intake pipe, impeller and electronics.</td>
-    <td><b>Sep 2026</b>: unit installed, with the display next to the outlet. <!-- TODO: version --></td>
+    <td><b>Jun 2026</b>: v2, back view. The DC motor support is optimised around the constraints set by the existing holes on the volute.</td>
+    <td><b>Sep 2026</b>: v2 assembly with the DC motor.</td>
+    <td><b>Sep 2026</b>: v2 installed, front view.</td>
   </tr>
 </table>
 
