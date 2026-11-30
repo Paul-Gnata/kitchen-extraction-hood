@@ -2,7 +2,7 @@
 
 A custom kitchen extraction hood designed in SolidWorks. It uses a 3D-printed radial fan and volute, driven by a 48 V DC motor with speed control and RPM readout.
 
-**Status:** v3 in progress, planned to be finished by the end of 2026. <!-- TODO: what changes in v3 --> Earlier iterations are kept locally and not tracked here.
+**Status:** v3 in progress, planned to be finished by the end of 2026. The v3 fan comes out of the CFD campaign described [below](#v3-cfd-of-the-fan). The final variant will be printed and tested on the bench. Earlier iterations are kept locally and not tracked here.
 
 ## Build log
 
@@ -28,6 +28,47 @@ A custom kitchen extraction hood designed in SolidWorks. It uses a 3D-printed ra
     <td><b>Sep 2026</b>: v2 installed, front view.</td>
   </tr>
 </table>
+
+## v3: CFD of the fan
+
+The v3 impeller and volute were defined with a steady CFD campaign (20–26 November 2026):
+- **Setup:** OpenFOAM `simpleFoam`, frozen-rotor MRF, k–ω SST, snappyHexMesh.
+- **Scope:** a baseline and five variants, 24 operating points.
+- **Target:** the highest fan static pressure at 4070 rpm around 300 m³/h. The fan has to fit inside the hood envelope and blow through the Ø80 mm hole in the wall.
+
+<img src="images/cfd/midplane-velocity.png" alt="Velocity magnitude on the mid blade-passage plane: baseline, variant 1, variant 2">
+
+*Velocity magnitude on the mid blade-passage plane at 300 m³/h: baseline, variant 1, variant 2.*
+
+Variant 2 is the final design. Compared with the baseline it has:
+- a curved shroud, and the nozzle reaching 3.5 mm into the impeller eye instead of 1.0 mm;
+- a nozzle radial gap of 0.6 mm instead of 1.0 mm;
+- blade trailing edges thinned from 2.0 to 1.2 mm;
+- a tongue nose radius of 7.5 mm instead of 4 mm.
+
+Two more variants were computed and discarded: one with a nozzle labyrinth and tongue fins, one with splitter blades.
+
+| At 4070 rpm | Baseline | Variant 2 (final) |
+|---|---|---|
+| Fan static pressure at 300 m³/h | −7.5 Pa | 66.8 Pa |
+| Total efficiency at 300 m³/h | 49.1 % | 62.9 % |
+| Free-discharge flow rate | 297.6 m³/h | 320.3 m³/h |
+| Speed needed for 400 m³/h (boost) | 5470 rpm | 5083 rpm |
+
+<img src="images/cfd/fan-curves.png" alt="Fan curves of all variants at 4070 rpm">
+
+*Fan curves at 4070 rpm. Left: total-pressure rise of every computed point. Right: fan static pressure between 280 and 320 m³/h; open circles mark free discharge.*
+
+<img src="images/cfd/energy-budget.png" alt="Energy budget at 300 m³/h per variant">
+
+*Where the shaft power goes at 300 m³/h, per variant.*
+
+**Limits:**
+- The results are not yet validated on the bench.
+- The steady frozen-rotor model fixes one blade position relative to the tongue.
+- The mesh has no prism layers, and there is no mesh-independence study.
+
+The acceptance check is the measured fan static pressure near 300 m³/h. It should be within 10–15 % of the computed 67 Pa.
 
 ## What's inside
 
